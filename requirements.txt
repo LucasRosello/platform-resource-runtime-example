@@ -1,0 +1,1 @@
+platform-resource-runtime @ git+https://github.com/LucasRosello/platform-resource-runtime-python.git
